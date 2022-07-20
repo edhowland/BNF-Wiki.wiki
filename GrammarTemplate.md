@@ -35,7 +35,14 @@ This section is optional.
 
 ## Links
 
-...link.to.language.home.page.   ...link..to.language.source.repository. ...link.to.license.
+...link.to.language.home.page.   ...link..to.language.source.repository.
+
+## License and Copyright
+
+This page should provide a 
+- Link to the  web page containing the license and/or copyright notice
+- Copyright notice. If applicable.
+- Type of license. If known. E.g. M.I.T. license-like. GPL compatible or Creative Commons type.
 
 [[Home]]
 

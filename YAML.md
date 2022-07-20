@@ -6,7 +6,7 @@
 
 ## Description and Version
 
-YAML (a recursive acronym for YAML Aint Markup Language) is a data serialization language designed to be human-friendly and work well with modern programming languages for common everyday tasks.
+> YAML (a recursive acronym for YAML Aint Markup Language) is a data serialization language designed to be human-friendly and work well with modern programming languages for common everyday tasks.
 
 
 ### Version
