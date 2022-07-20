@@ -35,7 +35,7 @@ This section is optional.
 
 ## Links
 
-...link.to.language.home.page.   ...link..to.language.source.repository.
+...link.to.language.home.page.   ...link..to.language.source.repository. ...link.to.license.
 
 [[Home]]
 

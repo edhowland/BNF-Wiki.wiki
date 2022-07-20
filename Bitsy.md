@@ -65,6 +65,7 @@ This section is optional.
 
 ## Links
 
+[Homepage](https://github.com/apbendi/bitsyspec/blob/master/BITSY.md) [Source Code](https://github.com/apbendi/bitsyspec) [M.I.T. License](https://github.com/apbendi/bitsyspec/raw/master/LICENSE.md)
 ...link.to.language.home.page.   ...link..to.language.source.repository.
 
 [[Home]]
