@@ -26,8 +26,8 @@ The exception to this rule is to be found in the '## Terminal' standalone sectio
 Terminals can  occur as often as needed in the right hand side of a production rule.
 Terminals are defined by enclosing them in double quotation marks.
 Special characters can be escaped with a backslash character. E.g. "\t".
-Terminals can also be aliased by a identifier begining with a lower case letter.
-Terminals can combine two words by camel casing them wiht the first letter being lowercase.
+Terminals can also be aliased by a identifier beginning with a lower case letter.
+Terminals can combine two words by camel casing them with the first letter being lowercase.
 There is an optional section on every grammar page on this wikii to describe terminals
 or tokens. That section can also use regular expression syntax to defined a
 pattern if it is enclosed between two forward slashes: E.g. '/pattern/'
@@ -86,6 +86,182 @@ The '::=' operator must follow a starting nonterminal  and precede that rule's p
 
 
 
-## Pr
+## Production Rules
+
+A grammar is defined as a set of one or more production rules. Each rule begins
+on its own line and may be continued on on subsequent lines.
+
+A rule consists of :
+
+1. Nonterminal
+2. '::=' operator
+3. Production
+
+It is helpful to separate each rule from its siblings by a single line.
+
+### Examples of production rules
+
+```EBNF
+<Start> ::= <Program>
+
+<Program> ::= <Alpha> ";" <Beta> (comma <Gamma>)*
+
+<Alpha> ::= <Foo> id "(" id ("," id)* ")"
+        | <Foo> "()"
+```
+
+
+
+## Productions
+
+A production is what a nonterminal produces or what it expands into.
+A Production can consist of one or terminals or nonterminals separated by whitespace
+A production can also have 2 or more alternatives delimited by the pipe or '|'
+operator. (See alternation below)
+
+
+### Example of productions
+
+```EBNF
+comma <WhiteSpace> semiColon
+
+<Foo> bar <Baz> "<span>"
+
+<Alpha> <Beta> | <Gamma> <Delta>
+```
+
+## Sequence
+
+Elements (nonterminals or terminals), can be grouped together by separating them
+with actual whitespace. If a particular  production would exceed a reasonable line length,
+it may be continued on the next line indented by enough  whitespace to line it under the start
+of its production after the '::=' operator.
+
+### Examples of sequences
+
+```EBNF
+<Alpha> ::= <Beta> <Gamma>
+
+
+<Beta> ::= id "(" ("," 
+           <Gamma>)*
+
+<Gama> ::= "foo" "bar" "baz"
+```
+
+
+## Alternation
+
+Two or more rules defined by the same nonterminal can be listed in sequence
+separated by the pipe symbol or the '|'.
+To enhance readability, if line lengths would exceed some reasonable maximum,
+start each subsequent rule by starting on the next line starting with the '|' symbol.
+
+### Examples of alternation
+
+```EBNF
+<Alpha> ::= <Foo> | <Bar> | <Baz>
+
+<Foo> ::= "A really long terminal is stated herein" id
+          | "Another really terminal here"
+          | "And the final alternative"
+```
+
+## Optional
+
+Any element (or grouped elements) may be made optional by trailing it with the '?'
+operator immediately after the preceding element (or group of elements).
+
+### Examples of optional productions
+
+```EBNF
+<Alpha> ::= <Beta>? <Gamma>
+
+<Beta> ::= (<Foo> <Bar>)?
+
+<Gamma> ::= ("alpha" | "beta" | "gamma")?
+```
+
+## Repetition
+
+There are 2 Repetition  operators:
+
+- '*' : will be repeated zero or more times
+- '+' : Will be repeated one or more times.
+
+### Examples of repetition
+
+```EBNF
+<Alpha> ::= <Foo>*
+
+<Foo> ::= <Bar>+
+
+<Bar> ::= ("a sequence" space "of" space "elements")*
+```
+
+
+## Grouping
+
+The precedence of the above sequence alternation, optional and repetition operators can be overridden by use
+of the '(', ')' symbols
+Groups can be nested within each other.
+
+### Examples of grouping
+
+
+```EBNF
+<Alpha> ::= ("foo" "bar" "baz") | (<Foo> <Bar>? <Baz>)+
+
+<Foo> ::= fooId (barId | bazId | quoId)*
+
+<Bar> ::= ((<Bar> ",")+ | (<Baz>))+
+```
+
+
+
+## Terminal or Token section (Opt)
+
+Terminals can be defined in an optional section called: '## Terminals'
+Here you can give aliases to double quoted terminals or define terminals
+with regular expression patterns.
+
+### Example of a '## Terminals' section
+
+```
+space ::= " "
+tab ::= "\t"
+newline ::= "\n"
+carriageReturn ::=  "\r"
+backslash ::= "\\"
+/* RegEx pattern examples */
+integer ::= /-?[1-9][0-9]*/
+whiteSpace ::= /\s/
+/* Or ... */
+whiteSpace ::= /[ \t\r\n]+/
+```
+
+
+## Epsilon
+
+Epsilon, or the empty symbol must be specified with the single 'E' symbol.
+
+Note: In EBNF,  it is often not necessary to use epsilon. The same effect can
+be achieved via the '*' repetition operator often in conjunction  with the grouping symbols.
+
+### Example of epsilon usage
+
+```EBNF
+<Alpha> ::= <Beta> <Gamma>
+            | <Delta>
+            | E
+```
+
+
+#### Counter example of the above without the 'E' or epsilon symbol.
+
+```EBNF
+<Alpha> ::= (((<Beta> <Gama>) | <Delta>)*
+```
+
 
 

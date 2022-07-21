@@ -22,7 +22,7 @@ Recent additions to the BNF Wiki: July 20th, 2022:
 
 ## Resources
 
-- Regex Flavored EBNF Cheatsheet
+-  Regular Expression Flavored EBNF cheatsheet: [[RegExEBNF]]
 - [Standard EBNF Cheatsheet](https://gist.github.com/refs/e6e84057eb047ee5f306b76e13f76d1e)
 - Use this template to create another capital letter landing page: [[CapitalTemplate]]
 - Use this template to create a specific grammar's page: [[GrammarTemplate]]
