@@ -10,7 +10,20 @@ recommended for use in this wiki.
 For the impatient, here are the main points with links:
 
 - [Comments](#comments)
-
+- [Terminals](#terminals)
+- [Nonterminals](#nonterminals)
+- [Produces operator ::=](#produces-operator)
+- [Production rules](#production-rules)
+- [Productions](#productions)
+- [Sequence separate with whitespace](#sequence)
+- [Alternation: pipe operator |](#alternation)
+- [Optional: ? postfix operator](#optional)
+- [Repetition](#repetition)
+  * The '*' postfix operator: zero or more times
+  * The '+' postfix operator: one or more times
+- [Grouping: '(', ')'](#grouping)
+- [Epsilon: 'E'](#epsilon)
+- [Tokens: optional section](#tokesns)
 ## Comments
 
 Comments must be enclosed inbetween C/C++ -style multiline comments.
@@ -78,7 +91,7 @@ Nonterminals can occur in any part of a production rule and as often as needed.
 - `<ElseClause>`
 - `<FunctionDefinition>`
 
-## Produces or Is Defined By operation
+## Produces operator
 
 The '::=' operator must follow a starting nonterminal  and precede that rule's productions.
 
@@ -225,27 +238,6 @@ Groups can be nested within each other.
 
 
 
-## Terminal or Token section (Opt)
-
-Terminals can be defined in an optional section called: '## Terminals'
-Here you can give aliases to double quoted terminals or define terminals
-with regular expression patterns.
-
-### Example of a '## Terminals' section
-
-```
-space ::= " "
-tab ::= "\t"
-newline ::= "\n"
-carriageReturn ::=  "\r"
-backslash ::= "\\"
-/* RegEx pattern examples */
-integer ::= /-?[1-9][0-9]*/
-whiteSpace ::= /\s/
-/* Or ... */
-whiteSpace ::= /[ \t\r\n]+/
-```
-
 
 ## Epsilon
 
@@ -270,4 +262,28 @@ be achieved via the '*' repetition operator often in conjunction  with the group
 ```
 
 
+
+
+## Tokens
+
+Tokens or terminals or lexemes can be defined outside the main EBNF block.
+
+Terminals can be defined in an optional section called: '## Terminals'
+Here you can give aliases to double quoted terminals or define terminals
+with regular expression patterns.
+
+### Example of a '## Terminals' section
+
+```
+space ::= " "
+tab ::= "\t"
+newline ::= "\n"
+carriageReturn ::=  "\r"
+backslash ::= "\\"
+/* RegEx pattern examples */
+integer ::= /-?[1-9][0-9]*/
+whiteSpace ::= /\s/
+/* Or ... */
+whiteSpace ::= /[ \t\r\n]+/
+```
 
