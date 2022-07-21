@@ -9,9 +9,9 @@ recommended for use in this wiki.
 
 For the impatient, here are the main points with links:
 
-- [Comments](http://...#Comments)
+- [Comments](#comments)
 
-## <a name="Comments"></a>Comments
+##Comments
 
 Comments must be enclosed inbetween C/C++ -style multiline comments.
 E.g. Begin a comment with : '/*', and end it with : '*/'.
