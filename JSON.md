@@ -24,6 +24,7 @@ ECMA-404 The JSON Data Interchange Standard
 Note: This grammar is from the JetBrains GitHub repository.
 The style of BNF is a bit odd. E.g. nonterminals are not bracketed by '<...>'.
 
+(If you find a better EBNF grammar for JSON, please edit this page and enter it here with attribution)
 ```EBNF
 {
 

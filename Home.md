@@ -4,7 +4,7 @@ A place to find all known and relevant grammars in Backus Naur Form (BNF) notati
 
 ## Finding a grammar for a specific language, file or markup format or protocol
 
-You can use the Find pages search above or click on the first letter of  the grammar name in the Alphabetical index below.
+You can use the Find a page pages search above or click on the first letter of  the grammar name in the Alphabetical index below.
 
 Note: If the name of your language or grammar is a single character, then try
 searching for the name as (X-lang). E.g. For the C programming language,
@@ -22,6 +22,7 @@ Recent additions to the BNF Wiki: July 20th, 2022:
 
 ## Resources
 
-EBNF Cheatsheet
-Use this template to create another capital letter landing page: [[CapitalTemplate]]
-Use this template to create a specific grammar's page: [[GrammarTemplate]]
+- Regex Flavored EBNF Cheatsheet
+- [Standard EBNF Cheatsheet](https://gist.github.com/refs/e6e84057eb047ee5f306b76e13f76d1e)
+- Use this template to create another capital letter landing page: [[CapitalTemplate]]
+- Use this template to create a specific grammar's page: [[GrammarTemplate]]

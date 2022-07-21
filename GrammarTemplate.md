@@ -7,12 +7,19 @@
 ## Description and Version
 
 Discussion around grammar. No more than a single paragraph.
+(Use blockquote symtax if you copy and pase the description here: '> quote goes here')
 
 ### Version
 
 - X.Y.Z (possible date)
 
 ## Grammar
+
+### Notes
+
+(Optional)
+(If you find a better EBNF grammar for this language, format or protocol, please edit this page and enter it here with attribution)
+
 
 ```EBNF
 <Program> ::= <NonTerminal>*
