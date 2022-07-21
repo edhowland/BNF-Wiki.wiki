@@ -67,7 +67,7 @@ Nonterminals can occur in any part of a production rule and as often as needed.
 
 ### Example nonterminals
 
-- <Program>
+- '<Program>'
 - <IfStatement>
 - <ElseClause>
 - <FunctionDefinition>
