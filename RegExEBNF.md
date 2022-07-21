@@ -11,7 +11,7 @@ For the impatient, here are the main points with links:
 
 - [Comments](#comments)
 
-##Comments
+## Comments
 
 Comments must be enclosed inbetween C/C++ -style multiline comments.
 E.g. Begin a comment with : '/*', and end it with : '*/'.
