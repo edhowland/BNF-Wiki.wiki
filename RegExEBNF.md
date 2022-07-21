@@ -5,7 +5,13 @@
 This cheatsheet describes Regular Expression Flavored EBNF notation as
 recommended for use in this wiki.
 
-## Comments
+## The TLDR
+
+For the impatient, here are the main points with links:
+
+- [Comments](http://...#Comments)
+
+## <a name="Comments"></a>Comments
 
 Comments must be enclosed inbetween C/C++ -style multiline comments.
 E.g. Begin a comment with : '/*', and end it with : '*/'.
