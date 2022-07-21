@@ -60,17 +60,17 @@ semiColon ::= ";"
 ## Nonterminals
 
 Nonterminals should be camel cased, with the first character being upper case
-and enclosed by angle brackets. E.g. '<CamelCase>'
+and enclosed by angle brackets. E.g. `<CamelCase>`
 Every production rule must be started with a nonterminal.
 Nonterminals can occur in any part of a production rule and as often as needed.
 
 
-### Example nonterminals
+### Example of nonterminals
 
-- '<Program>'
-- <IfStatement>
-- <ElseClause>
-- <FunctionDefinition>
+- `<Program>`
+- `<IfStatement>`
+- `<ElseClause>`
+- `<FunctionDefinition>`
 
 ## Produces or Is Defined By operation
 
@@ -163,7 +163,7 @@ start each subsequent rule by starting on the next line starting with the '|' sy
 <Alpha> ::= <Foo> | <Bar> | <Baz>
 
 <Foo> ::= "A really long terminal is stated herein" id
-          | "Another really terminal here"
+          | "Another really long terminal here"
           | "And the final alternative"
 ```
 
