@@ -23,7 +23,7 @@ For the impatient, here are the main points with links:
   * The '+' postfix operator: one or more times
 - [Grouping: '(', ')'](#grouping)
 - [Epsilon: 'E'](#epsilon)
-- [Tokens: optional section](#tokesns)
+- [Tokens: optional section](#tokens)
 ## Comments
 
 Comments must be enclosed inbetween C/C++ -style multiline comments.
