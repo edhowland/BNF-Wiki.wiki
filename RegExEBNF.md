@@ -9,18 +9,26 @@ recommended for use in this wiki.
 
 For the impatient, here are the main points with links:
 
+The operators, sequence and alternation are in precedence order from highest
+to lowest. Parenthesis can be used to override this order.
+
 - [Comments](#comments)
+  * `/* This is my comment */`
 - [Terminals](#terminals)
+  * `"EncloseDoubleQuotes"`
+  * `Aliased_Lexeme` See [Tokens](#tokens) or [Lexeme](#lexeme)
 - [Nonterminals](#nonterminals)
+  * `<EncloseMePointyBrackets>`
 - [Produces operator ::=](#produces-operator)
 - [Production rules](#production-rules)
 - [Productions](#productions)
-- [Sequence separate with whitespace](#sequence)
-- [Alternation: pipe operator |](#alternation)
 - [Optional: ? postfix operator](#optional)
-- [Repetition](#repetition)
+  * `<NonTerminal>?`
+- [Repetition](#repetition) postfix operators
   * The '*' postfix operator: zero or more times
   * The '+' postfix operator: one or more times
+- [Sequence separate with whitespace](#sequence)
+- [Alternation: pipe operator |](#alternation)
 - [Grouping: '(', ')'](#grouping)
 - [Epsilon: 'E'](#epsilon)
 - [Tokens: optional section](#tokens)
@@ -287,3 +295,12 @@ whiteSpace ::= /\s/
 whiteSpace ::= /[ \t\r\n]+/
 ```
 
+
+
+## Lexeme
+
+A lexeme is definedd as the smallest atomic segment of a linguist structure.
+Since it cannot be broken down further, it is synonymous with a grammar's terminal.
+In parsers, a lexeme is the unit returned by the lexical phase of the parse pipeline.
+
+[Lexeme: Wiktionary.org [(https://en.wiktionary.org/wiki/lexeme#English)
