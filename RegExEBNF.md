@@ -53,8 +53,8 @@ The exception to this rule is to be found in the '## Terminal' standalone sectio
 Terminals can  occur as often as needed in the right hand side of a production rule.
 Terminals are defined by enclosing them in double quotation marks.
 Special characters can be escaped with a backslash character. E.g. "\t".
-Terminals can also be aliased by a identifier beginning with a lower case letter.
-Terminals can combine two words by camel casing them with the first letter being lowercase.
+Terminals can also be aliased by a identifier, a string not enclosed in any quotes but must not have embedded spaces.
+Terminals can combine two words by camel casing them.
 There is an optional section on every grammar page on this wikii to describe terminals
 or tokens. That section can also use regular expression syntax to defined a
 pattern if it is enclosed between two forward slashes: E.g. '/pattern/'
@@ -69,7 +69,7 @@ integer ::= /-?[0-9]+/
 /* A common pattern for a programming language variable or function identefier: */
 id ::=  /_[a-zA-Z]([0-9]|[_a-zA-Z])*/
 /* Multiword terminal identifiers */
-ifKeyWord ::= "if"
+IfKeyWord ::= "if"
 semiColon ::= ";"
 ```
 
@@ -88,6 +88,11 @@ semiColon ::= ";"
 
 Nonterminals should be camel cased, with the first character being upper case
 and enclosed by angle brackets. E.g. `<CamelCase>`
+
+Note: This is not strictly necessary. Nonterminals can be any any identifier
+like string. EBNFs tend to vary wildly on this format. Importing an EBNF
+from another source it may be ok to violate this rule.
+
 Every production rule must be started with a nonterminal.
 Nonterminals can occur in any part of a production rule and as often as needed.
 
