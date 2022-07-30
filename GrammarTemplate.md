@@ -37,8 +37,8 @@ terminal2 ::= /regex.pattern/
 ## BNF Playground permalink
 
 This section is optional.
+[https://bnfplayground.pauliankline.com](https://bnfplayground.pauliankline.com)
 
-...link.to.bnf.playground.permalink.
 
 ## Links
 
